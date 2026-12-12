@@ -1,0 +1,23 @@
+{
+  "cfg_hash": "3e5b036ac0",
+  "cfg": {
+    "seed": 1,
+    "epochs": 60,
+    "batch": 16,
+    "lr": 0.0005,
+    "wd": 0.01,
+    "mixup": 0.1,
+    "cache": "plain320",
+    "aug": "baseline_exact",
+    "norm": "imagenet",
+    "loss": "wce",
+    "ls": 0.1,
+    "tau": 1.0
+  },
+  "metrics": {
+    "best_val_macro_f1": 0.7088623748099345,
+    "swa_val_macro_f1": 0.7087133039213712,
+    "train_sec": 6427.964323997498,
+    "epochs_run": 60
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "cfg_hash": "040d0fea08",
+  "cfg": {
+    "seed": 1,
+    "epochs": 30,
+    "batch": 32,
+    "warm": 3,
+    "patience": 8,
+    "ema": 0.995,
+    "drop": 0.3,
+    "drop_path": 0.1,
+    "cache": "plain320",
+    "aug": "baseline",
+    "loss": "wce",
+    "ls": 0.1,
+    "tau": 1.0,
+    "lr_backbone": 5e-05,
+    "lr_head": 0.001,
+    "wd": 0.05,
+    "arch": "vit_s",
+    "norm": "half"
+  },
+  "metrics": {
+    "best_val_macro_f1": 0.7132100173776927,
+    "train_sec": 1974.6587958335876,
+    "epochs_run": 30
+  }
+}
